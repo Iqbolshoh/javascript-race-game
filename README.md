@@ -37,7 +37,7 @@
 - 🏁 **Six levels**: from short three-letter words to long IT terms, plus an endless grand prix that keeps going until the last heart.
 - ⭐ **Stars and records**: finish with 3, 2 or 1 hearts left for ⭐⭐⭐, ⭐⭐ or ⭐; your best score is saved and a new record gets its own trophy screen.
 - 🔤 **Two alphabets**: Uzbek words in **Latin** or **Cyrillic**, switched on the level board.
-- 🗣 **Three interface languages**: Uzbek (default), Russian and English.
+- 🗣 **Three interface languages**: Uzbek (default, in the new Latin alphabet with ö, ğ, ş, ç), Russian and English.
 - 📱 **Works on phones**: tap the road to bring up the keyboard; the scene scales to the screen.
 - ⏸ **Fair pauses**: switching tabs pauses the race instead of crashing you.
 - 🔒 **Private**: progress stays in the browser (`localStorage`); nothing is sent anywhere.
@@ -94,7 +94,7 @@ All screenshots come from real races typed in the browser.
 | Speed | barriers come faster on higher levels and every 8 cleared barriers |
 | Accuracy | correct keys ÷ all keys |
 
-The Latin words are Uzbek words that can be typed on a plain US QWERTY keyboard. The Cyrillic words need a Cyrillic (Uzbek or Russian) layout.
+The Latin words are Uzbek words without the new-alphabet letters ö, ğ, ş and ç, so all of them can be typed on a plain US QWERTY keyboard. The Cyrillic words need a Cyrillic (Uzbek or Russian) layout.
 
 ## 🚀 Getting Started
 
