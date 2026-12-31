@@ -103,8 +103,8 @@ Open `index.html` in a browser. It works straight from disk (`file://`).
 Or serve the folder with any static server:
 
 ```sh
-git clone https://github.com/Iqbolshoh/js-race-game.git
-cd js-race-game
+git clone https://github.com/Iqbolshoh/javascript-race-game.git
+cd javascript-race-game
 python3 -m http.server 8000
 # open http://127.0.0.1:8000/
 ```
