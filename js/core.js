@@ -1,5 +1,5 @@
 /*
- * Shared helpers for the standalone Race game, taken from itfast.uz/games
+ * Shared helpers for the standalone JS Race Game, taken from itfast.uz/games
  * (public/js/games.js): strings, DOM builder, localStorage store, lucide
  * icons, Web Audio sound effects, the top bar, the result window, the
  * "how to play" row and the level board. Plus what a static site needs on

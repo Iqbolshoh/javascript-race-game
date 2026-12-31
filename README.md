@@ -1,4 +1,4 @@
-# 🏎️ Race: Typing Game
+# 🏎️ JS Race Game
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -9,7 +9,7 @@
 ![Languages](https://img.shields.io/badge/UI-UZ%20%7C%20RU%20%7C%20EN-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-**Race** is a **typing game** for the browser. A yellow car drives through a night city while barriers roll towards it, each one carrying a word on a sign. **Type the word and the car jumps over the barrier.** Type fast and the car speeds up: the road rushes by, speed lines appear and the speedometer climbs to 220 km/h. Stop or make mistakes and the barrier gets there first. You have three hearts. It is plain **HTML, CSS and JavaScript** with a Canvas 2D scene: no framework, no build step, no server code, and it even runs straight from disk.
+**JS Race Game** is a **typing game** for the browser. A yellow car drives through a night city while barriers roll towards it, each one carrying a word on a sign. **Type the word and the car jumps over the barrier.** Type fast and the car speeds up: the road rushes by, speed lines appear and the speedometer climbs to 220 km/h. Stop or make mistakes and the barrier gets there first. You have three hearts. It is plain **HTML, CSS and JavaScript** with a Canvas 2D scene: no framework, no build step, no server code, and it even runs straight from disk.
 
 ▶️ **Play it live:** [itfast.uz/games/race](https://itfast.uz/games/race)
 
