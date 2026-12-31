@@ -131,7 +131,7 @@ The browser's Back and Forward buttons move between the level board and levels.
 ## 🗂 Project Structure
 
 ```
-js-race-game/
+javascript-race-game/
 ├── index.html        # top bar (exit, title, UZ/RU/EN, sound, fullscreen) + game stage
 ├── css/
 │   └── style.css     # colour tokens, top bar, level board, HUD, race stage, result window
