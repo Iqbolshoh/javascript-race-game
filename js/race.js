@@ -101,10 +101,12 @@
 
         this.hud = {
             speed: el('strong', { text: '0' }),
-            score: el('strong', { text: '0 / ' + this.targetCount }),
-            level: el('strong', { text: t('level_n', { n: index + 1 }) }),
+            score: el('strong', { text: '0' }),
+            level: el('strong', { text: String(index + 1) }),
             hearts: el('span', { class: 'gm-race-hearts' })
         };
+        // A new gauge for every race: drop the parts cached from the previous one.
+        this.gaugeArc = this.gaugeNeedle = null;
         this.gauge = el('div', { class: 'gm-gauge', html: '<svg viewBox="0 0 120 70" aria-hidden="true"><path d="M10 62 A50 50 0 0 1 110 62" fill="none" stroke="#e2e7f1" stroke-width="10" stroke-linecap="round"/><path class="gm-gauge-arc" d="M10 62 A50 50 0 0 1 110 62" fill="none" stroke="#fec900" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/><g class="gm-gauge-needle"><line x1="60" y1="62" x2="60" y2="20" stroke="#021a5a" stroke-width="4" stroke-linecap="round"/></g><circle cx="60" cy="62" r="6" fill="#021a5a"/></svg>' });
         var hud = el('div', { class: 'gm-stats gm-race-hud' }, [
             el('div', { class: 'gm-stat gm-race-speed' }, [this.gauge, el('div', null, [this.hud.speed, el('span', { text: t('race_kmh') })])]),
@@ -139,7 +141,7 @@
         this.root.replaceChildren(top, hud, this.stage, this.wordLine, el('p', { class: 'gm-hint', text: t('race_hint') }));
 
         this.state = {
-            t: 0, last: null, lives: 3, score: 0, level: 1, cleared: 0, errors: 0, typed: 0,
+            t: 0, last: null, lives: 3, score: 0, level: index + 1, cleared: 0, errors: 0, typed: 0,
             hits: [], obstacles: [], roadOffset: 0, shake: 0, flash: 0, swerve: 0, sparks: [], recent: [], maxKmh: 0
         };
         this.resize();
@@ -252,9 +254,10 @@
                 tg.goneAt = st.t;
                 st.cleared++;
                 st.score += Array.from(tg.word).length * st.level;
+                // Every 8 barriers the traffic speeds up and the words get longer.
+                if (st.cleared % 8 === 0) { st.level++; st.levelFlash = 1.2; }
                 st.swerve = 1;
                 for (var i = 0; i < 14; i++) st.sparks.push({ x: tg.x, y: this.H / 2, vx: (Math.random() - 0.3) * 260, vy: (Math.random() - 0.5) * 260, life: 0.6 });
-                this.hud.score.textContent = st.cleared + ' / ' + this.targetCount;
                 if (!RACE_LEVELS[this.levelIndex].endless && st.cleared >= this.targetCount) {
                     this.win();
                     return;
